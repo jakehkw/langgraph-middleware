@@ -1,0 +1,25 @@
+# Source files (already compiled into dist/)
+src/
+examples/
+tests/
+
+# Config files (not needed at runtime)
+tsconfig.json
+eslint.config.mjs
+vitest.config.ts
+.gitignore
+.npmignore
+
+# Development
+.vscode/
+.idea/
+node_modules/.cache
+
+# Docs (not bundled in package)
+doc/
+
+# Environment & logs
+.env
+.env.*
+*.log
+doc/

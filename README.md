@@ -51,6 +51,7 @@ This library is ideal for:
 
 ```ts
 import { StateGraph, Annotation, START, END } from "@langchain/langgraph";
+import "langgraph-middleware";
 
 const GraphState = Annotation.Root({
   input: Annotation<string>(),
@@ -91,6 +92,7 @@ Create reusable modules that modify any graph before compilation:
 
 ```ts
 import { StateGraph, Annotation, START, END, type StateGraphWithInject } from "@langchain/langgraph";
+import "langgraph-middleware";
 
 const MyAnnotation = Annotation.Root({ value: Annotation<string>() });
 
@@ -141,6 +143,7 @@ const graph = new StateGraph(MyAnnotation)
 
 ```ts
 import { BaseCallbackHandler } from "@langchain/core/callbacks/base";
+import "langgraph-middleware";
 
 class MyTimer extends BaseCallbackHandler {
   name = "MyTimer";
@@ -276,3 +279,16 @@ MIT © jakehkw
 
 - GitHub: https://github.com/jakehkw/langgraph-middleware
 - npm: https://www.npmjs.com/package/langgraph-middleware
+
+---
+
+## For Maintainers & AI Assistants
+
+This repository includes a rich `CONTEXT.md` file containing:
+- Complete domain model and architecture decisions
+- Detailed explanation of timing (builder-time vs compile-time)
+- All important limitations and gotchas with rationale
+- Expanded keywords and recommendation triggers
+- When (and when not) to recommend this package
+
+When working on this codebase or answering questions about LangGraph middleware patterns, read `CONTEXT.md` first. It is designed to serve as high-fidelity persistent context for future RAG / AI-assisted work.

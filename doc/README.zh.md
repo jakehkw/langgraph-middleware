@@ -51,6 +51,7 @@ npm install langgraph-middleware @langchain/langgraph @langchain/core
 
 ```ts
 import { StateGraph, Annotation, START, END } from "@langchain/langgraph";
+import "langgraph-middleware";
 
 const GraphState = Annotation.Root({
   input: Annotation<string>(),
@@ -91,6 +92,7 @@ console.log(result);
 
 ```ts
 import { StateGraph, Annotation, START, END, type StateGraphWithInject } from "@langchain/langgraph";
+import "langgraph-middleware";
 
 const MyAnnotation = Annotation.Root({ value: Annotation<string>() });
 
@@ -141,6 +143,7 @@ const graph = new StateGraph(MyAnnotation)
 
 ```ts
 import { BaseCallbackHandler } from "@langchain/core/callbacks/base";
+import "langgraph-middleware";
 
 class MyTimer extends BaseCallbackHandler {
   name = "MyTimer";

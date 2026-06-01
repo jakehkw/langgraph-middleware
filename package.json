@@ -1,6 +1,6 @@
 {
   "name": "langgraph-middleware",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Middleware utilities for LangGraph StateGraph — inject modules, before/after hooks, error catching, and callback observation",
   "type": "module",
   "main": "./dist/index.js",
